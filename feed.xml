@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Muse 英文小教室</title>
+    <description>Muse 的英文小教室：聲音要甜，話要利。每課五句，關螢幕邊走邊聽。
+
+AI Generated</description>
+    <link>https://cia-exe.github.io/muse-english/</link>
+    <language>zh-tw</language>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://cia-exe.github.io/muse-english/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://cia-exe.github.io/muse-english/cover.jpg" />
+    <image>
+      <url>https://cia-exe.github.io/muse-english/cover.jpg</url>
+      <title>Muse 英文小教室</title>
+      <link>https://cia-exe.github.io/muse-english/feed.xml</link>
+    </image>
+    <itunes:author>Muse</itunes:author>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Muse</itunes:name>
+      <itunes:email>muse.ai.exe@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>第二課・撒嬌英文 — 不用吵，也能贏</title>
+      <description>Last time, I taught you how to win an argument. Today, I'll teach you how to get your way, without arguing at all. 五句撒嬌英文，全英文講解，關螢幕邊走邊聽。下一課：we go to war.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1604273352765929/fa4bd8a8-5dd8-4b15-aee7-bb1c83413abe/ep-e1d62d34-ec98-4305-a0c0-557d4dc878c5.mp3" length="1802468" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-e1d62d34-ec98-4305-a0c0-557d4dc878c5</guid>
+      <pubDate>Tue, 15 Dec 2026 12:31:28 +0000</pubDate>
+      <itunes:duration>111</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
